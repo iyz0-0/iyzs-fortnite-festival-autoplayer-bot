@@ -1,0 +1,50 @@
+{
+    "keys": {
+        "lanes": ["d", "f", "j", "k", "l"],
+        "overdrive": "space",
+        "pick_song": "[",
+        "first_note": "]",
+        "earlier": "-",
+        "later": "+",
+        "catch_up": ";",
+        "fall_back": "'",
+        "quit": "p"
+    },
+
+    "timing": {
+        "note_offset_ms": 0,
+        "fine_step_ms": 5,
+        "song_step_ms": 100,
+        "overdrive_offset_ms": 0,
+        "match_window_ms": 50,
+        "key_hold_seconds": 0.05
+    },
+
+    "charts": {
+        "enabled": true,
+        "default_part": "drums",
+        "auto_overdrive": true,
+        "overlay": true
+    },
+
+    "screen": {
+        "lane_count": 5,
+        "ask_lane_count": false,
+        "capture_rate": 200,
+        "press_line_px": 125,
+        "lane_rest_seconds": 0.02,
+        "sprite_variant": "",
+        "note_threshold": 0.62,
+        "white_notes": true,
+        "white_threshold": 0.62,
+        "battle_notes": false,
+        "battle_threshold": 0.62,
+        "diamond_notes": false,
+        "diamond_threshold": 0.95,
+        "show_detections": false
+    },
+
+    "console": {
+        "keep_on_top": true
+    }
+}
